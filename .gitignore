@@ -1,0 +1,31 @@
+# Ignore everything by default
+*
+!*/
+
+# Source code and documentation
+!*.py
+!*.md
+!requirements.txt
+!.gitignore
+!LICENSE*
+
+# Python generated files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Academic presentations and screenshots
+/ppt/
+/output screenshot/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and operating system files
+.DS_Store
+.vscode/
+.idea/
